@@ -1,0 +1,882 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>원페이지 스튜디오 — 홈페이지 긴급 수정 49,000원 · 원페이지 랜딩 제작</title>
+<meta name="description" content="모바일에서 깨진 화면, 안 눌리는 전화 버튼, 오래된 문구. 수정 3곳까지 당일 49,000원. 반응형 원페이지 랜딩은 5섹션 48~72시간." />
+<meta property="og:title" content="원페이지 스튜디오 — 홈페이지 긴급 수정 · 원페이지 랜딩 제작" />
+<meta property="og:description" content="수정 3곳 이내 당일 처리 49,000원 / 5섹션 반응형 원페이지 랜딩 48~72시간" />
+<meta property="og:type" content="website" />
+<meta name="theme-color" content="#14161a" />
+<style>
+  :root{
+    --ink:#14161a;
+    --ink-2:#2a2e36;
+    --paper:#f6f4ef;
+    --paper-2:#efece4;
+    --white:#ffffff;
+    --muted:#6a6f79;
+    --muted-2:#8b909a;
+    --line:#dcd8ce;
+    --line-dark:rgba(255,255,255,.14);
+    --accent:#ff5a1f;
+    --accent-soft:#ffe8de;
+    --accent-ink:#a8340a;
+    --radius:18px;
+    --radius-sm:12px;
+    --shadow:0 18px 50px -28px rgba(20,22,26,.45);
+    --max:1120px;
+    --pad:clamp(18px,4.4vw,32px);
+    --sans:"Pretendard","Pretendard Variable",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","Helvetica Neue",Arial,sans-serif;
+    --mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace;
+  }
+  *,*::before,*::after{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:var(--sans);
+    font-size:16px;
+    line-height:1.62;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+    overflow-x:hidden;
+  }
+  img,svg{max-width:100%;display:block;}
+  a{color:inherit;text-decoration:none;}
+  button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;}
+  h1,h2,h3,h4,p{margin:0;}
+  ul{margin:0;padding:0;list-style:none;}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px;}
+
+  .wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 var(--pad);}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;
+    font-family:var(--mono);
+    font-size:12px;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--accent-ink);
+    background:var(--accent-soft);
+    border:1px solid rgba(255,90,31,.22);
+    padding:7px 12px;border-radius:999px;
+  }
+  .eyebrow--dark{background:rgba(255,90,31,.14);border-color:rgba(255,90,31,.34);color:#ffb69c;}
+  .sec{padding:clamp(56px,8vw,96px) 0;}
+  section[id],main[id]{scroll-margin-top:74px;}
+  @media (max-width:899px){
+    body{padding-bottom:74px;}
+  }
+  .sec-head{max-width:720px;margin-bottom:clamp(26px,3.6vw,44px);}
+  .sec-head h2{
+    font-size:clamp(26px,4.2vw,40px);
+    line-height:1.22;letter-spacing:-.02em;font-weight:800;
+    margin:16px 0 12px;word-break:keep-all;
+  }
+  .sec-head p{color:var(--muted);font-size:clamp(15px,1.6vw,17px);word-break:keep-all;}
+
+  /* ---------- header ---------- */
+  .site-head{
+    position:sticky;top:0;z-index:60;
+    background:rgba(246,244,239,.86);
+    backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+    border-bottom:1px solid transparent;
+    transition:border-color .2s ease,background .2s ease;
+  }
+  .site-head.is-scrolled{border-bottom-color:var(--line);}
+  .head-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px;}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.01em;font-size:16px;}
+  .brand-mark{
+    width:28px;height:28px;border-radius:9px;flex:0 0 auto;
+    background:linear-gradient(140deg,var(--accent),#ff8a4c 70%);
+    display:grid;place-items:center;color:#fff;font-family:var(--mono);font-size:13px;font-weight:700;
+  }
+  .brand small{display:block;font-family:var(--mono);font-size:10px;letter-spacing:.16em;color:var(--muted-2);font-weight:600;text-transform:uppercase;}
+  .nav{display:none;gap:26px;font-size:14px;color:var(--ink-2);font-weight:600;}
+  .nav a{padding:6px 0;border-bottom:2px solid transparent;}
+  .nav a:hover{border-bottom-color:var(--accent);}
+  .head-cta{
+    display:inline-flex;align-items:center;gap:8px;
+    background:var(--ink);color:#fff;font-weight:700;font-size:14px;
+    padding:11px 16px;border-radius:999px;white-space:nowrap;
+    transition:transform .15s ease,background .15s ease;
+  }
+  .head-cta:hover{background:var(--accent);transform:translateY(-1px);}
+
+  /* ---------- hero ---------- */
+  .hero{
+    position:relative;overflow:hidden;
+    background:var(--ink);color:#f7f5f1;
+    padding:clamp(48px,7vw,84px) 0 clamp(40px,6vw,64px);
+  }
+  .hero::before{
+    content:"";position:absolute;inset:0;
+    background:
+      radial-gradient(900px 420px at 82% -8%,rgba(255,90,31,.30),transparent 70%),
+      radial-gradient(620px 380px at 4% 106%,rgba(72,120,255,.16),transparent 72%);
+    pointer-events:none;
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;opacity:.16;pointer-events:none;
+    background-image:linear-gradient(var(--line-dark) 1px,transparent 1px),linear-gradient(90deg,var(--line-dark) 1px,transparent 1px);
+    background-size:64px 64px;
+    mask-image:radial-gradient(circle at 50% 30%,#000,transparent 78%);
+    -webkit-mask-image:radial-gradient(circle at 50% 30%,#000,transparent 78%);
+  }
+  .hero .wrap{position:relative;z-index:1;}
+  .hero-grid{display:grid;gap:clamp(28px,5vw,56px);align-items:end;}
+  .hero h1{
+    font-size:clamp(32px,6.2vw,60px);
+    line-height:1.12;letter-spacing:-.035em;font-weight:850;
+    margin:20px 0 18px;word-break:keep-all;
+  }
+  .hero h1 .hl{
+    color:#ffb69c;
+    background:linear-gradient(transparent 62%,rgba(255,90,31,.28) 62%);
+    padding-right:2px;
+  }
+  .hero-lead{color:#c9c6c0;font-size:clamp(15px,1.8vw,18px);max-width:34em;word-break:keep-all;}
+  .hero-lead strong{color:#fff;font-weight:700;}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px;}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:9px;
+    font-weight:800;font-size:15px;letter-spacing:-.01em;
+    padding:15px 22px;border-radius:14px;min-height:52px;
+    transition:transform .15s ease,box-shadow .2s ease,background .2s ease,color .2s ease;
+  }
+  .btn:hover{transform:translateY(-2px);}
+  .btn--primary{background:var(--accent);color:#fff;box-shadow:0 14px 30px -14px rgba(255,90,31,.75);}
+  .btn--primary:hover{background:#ff6b34;}
+  .btn--ghost{border:1px solid rgba(255,255,255,.28);color:#fff;}
+  .btn--ghost:hover{background:rgba(255,255,255,.08);}
+  .btn--ink{background:var(--ink);color:#fff;}
+  .btn--ink:hover{background:var(--accent);}
+  .btn--line{border:1px solid var(--line);background:var(--white);color:var(--ink);}
+  .btn--line:hover{border-color:var(--ink);}
+  .hero-note{
+    display:flex;flex-wrap:wrap;gap:6px 18px;
+    margin-top:22px;font-size:13px;color:#a9a5a0;font-family:var(--mono);letter-spacing:.02em;
+  }
+  .hero-note span{display:inline-flex;align-items:center;gap:7px;}
+  .hero-note span::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--accent);flex:0 0 auto;}
+
+  /* price chips in hero */
+  .hero-cards{display:grid;gap:12px;}
+  .mini{
+    border:1px solid var(--line-dark);
+    background:rgba(255,255,255,.045);
+    border-radius:16px;padding:18px 20px;
+    display:grid;gap:4px;
+  }
+  .mini-top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;}
+  .mini-name{font-size:13px;color:#b9b5b0;font-weight:700;letter-spacing:-.01em;}
+  .mini-price{font-size:clamp(20px,2.6vw,26px);font-weight:850;letter-spacing:-.03em;color:#fff;white-space:nowrap;}
+  .mini-price small{font-size:12px;font-weight:600;color:#a9a5a0;letter-spacing:0;margin-left:4px;}
+  .mini-meta{font-size:12.5px;color:#9d9993;font-family:var(--mono);}
+  .mini--hot{border-color:rgba(255,90,31,.5);background:rgba(255,90,31,.10);}
+  .mini-flag{
+    display:inline-block;font-size:11px;font-weight:800;letter-spacing:.06em;
+    color:#ffb69c;background:rgba(255,90,31,.18);border:1px solid rgba(255,90,31,.35);
+    padding:3px 8px;border-radius:6px;margin-bottom:6px;
+    justify-self:start;
+  }
+
+  /* ---------- strip ---------- */
+  .strip{background:var(--ink-2);color:#e8e5df;border-top:1px solid rgba(255,255,255,.07);}
+  .strip-inner{
+    display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:1px;background:rgba(255,255,255,.08);
+  }
+  .strip-item{background:var(--ink-2);padding:18px 16px;text-align:center;}
+  .strip-item b{display:block;font-size:clamp(17px,2.4vw,22px);letter-spacing:-.02em;}
+  .strip-item span{font-size:11.5px;color:#9d9993;letter-spacing:.04em;font-family:var(--mono);}
+
+  /* ---------- pain cards ---------- */
+  .cards-3{display:grid;gap:14px;}
+  .pain{
+    background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+    padding:22px;display:grid;gap:8px;min-width:0;
+  }
+  .pain-num{font-family:var(--mono);font-size:11px;letter-spacing:.12em;color:var(--accent-ink);}
+  .pain h3{font-size:17px;font-weight:800;letter-spacing:-.02em;word-break:keep-all;}
+  .pain p{font-size:14px;color:var(--muted);word-break:keep-all;}
+
+  /* ---------- pricing ---------- */
+  .pricing{background:var(--paper-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .price-grid{display:grid;gap:16px;}
+  .plan{
+    background:var(--white);border:1px solid var(--line);border-radius:22px;
+    padding:clamp(22px,3.4vw,30px);display:flex;flex-direction:column;gap:18px;min-width:0;
+    box-shadow:var(--shadow);
+  }
+  .plan--feature{border:2px solid var(--ink);position:relative;}
+  .plan-badge{
+    position:absolute;top:-13px;left:22px;
+    background:var(--accent);color:#fff;font-size:11.5px;font-weight:800;letter-spacing:.06em;
+    padding:5px 10px;border-radius:8px;
+  }
+  .plan-kicker{font-family:var(--mono);font-size:11.5px;letter-spacing:.14em;color:var(--muted-2);text-transform:uppercase;}
+  .plan h3{font-size:clamp(20px,2.6vw,24px);font-weight:850;letter-spacing:-.03em;word-break:keep-all;}
+  .plan-price{display:flex;align-items:baseline;gap:9px;flex-wrap:wrap;}
+  .plan-price b{font-size:clamp(30px,4.4vw,40px);font-weight:850;letter-spacing:-.045em;line-height:1;}
+  .plan-price del{color:var(--muted-2);font-size:15px;font-weight:600;}
+  .plan-price em{font-style:normal;font-size:13px;color:var(--accent-ink);font-weight:800;background:var(--accent-soft);padding:3px 8px;border-radius:6px;}
+  .plan-desc{font-size:14.5px;color:var(--muted);word-break:keep-all;}
+  .plan ul{display:grid;gap:9px;font-size:14.5px;}
+  .plan li{display:flex;gap:9px;align-items:flex-start;word-break:keep-all;}
+  .plan li::before{
+    content:"";flex:0 0 auto;width:16px;height:16px;margin-top:4px;border-radius:50%;
+    background:var(--ink);
+    mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3.5 8.4l2.6 2.6 6-6.4' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+    mask-size:contain;-webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3.5 8.4l2.6 2.6 6-6.4' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+    -webkit-mask-size:contain;
+  }
+  .plan .btn{margin-top:auto;width:100%;}
+  .plan-foot{font-size:12.5px;color:var(--muted-2);font-family:var(--mono);letter-spacing:.01em;}
+
+  /* scope table */
+  .scope{margin-top:clamp(28px,4vw,44px);display:grid;gap:14px;}
+  .scope-box{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px;min-width:0;}
+  .scope-box h4{font-size:13px;letter-spacing:.06em;font-family:var(--mono);color:var(--muted-2);text-transform:uppercase;margin-bottom:12px;}
+  .chips{display:flex;flex-wrap:wrap;gap:7px;}
+  .chip{font-size:13px;font-weight:600;padding:7px 11px;border-radius:999px;background:var(--paper-2);border:1px solid var(--line);word-break:keep-all;}
+  .chip--yes{background:#eef7ef;border-color:#cfe6d2;color:#1f5c2c;}
+  .chip--no{background:#fbf1ee;border-color:#efd6cd;color:#8a3a20;}
+
+  /* ---------- cases ---------- */
+  .case-grid{display:grid;gap:18px;}
+  .case{
+    background:var(--white);border:1px solid var(--line);border-radius:22px;overflow:hidden;
+    display:flex;flex-direction:column;min-width:0;box-shadow:var(--shadow);
+  }
+  .case-shot{position:relative;background:#101318;padding:52px clamp(16px,3vw,26px) clamp(18px,3vw,26px);}
+  .case-shot::after{
+    content:"";position:absolute;inset:0;pointer-events:none;
+    background:radial-gradient(420px 200px at 70% 0%,rgba(255,90,31,.16),transparent 70%);
+  }
+  .browser{
+    position:relative;border-radius:12px;overflow:hidden;background:#fff;
+    border:1px solid rgba(255,255,255,.14);box-shadow:0 20px 40px -22px #000;
+  }
+  .browser-bar{display:flex;align-items:center;gap:5px;padding:8px 10px;background:#e9e6df;border-bottom:1px solid #d7d3ca;}
+  .browser-bar i{width:7px;height:7px;border-radius:50%;background:#c3bfb6;display:block;}
+  .browser-url{
+    margin-left:6px;flex:1;height:12px;border-radius:4px;background:#fff;border:1px solid #d7d3ca;
+    font-family:var(--mono);font-size:7px;line-height:12px;color:#b3aea4;padding:0 5px;
+    overflow:hidden;white-space:nowrap;
+  }
+  .mock{padding:12px 12px 0;background:#fdfcfa;display:grid;gap:8px;min-height:150px;}
+  .mock-dark{background:#171a20;}
+  .mock .m-eyebrow{height:6px;width:38%;border-radius:3px;background:#e2ded5;}
+  .mock .m-h{height:11px;width:88%;border-radius:3px;background:#c9c4b9;}
+  .mock .m-h.two{width:64%;}
+  .mock-dark .m-eyebrow{background:#3a3f48;}
+  .mock-dark .m-h{background:#4d535d;}
+  .mock .m-p{height:5px;width:76%;border-radius:3px;background:#eae6dd;}
+  .mock-dark .m-p{background:#2b3038;}
+  .mock-cta{display:flex;gap:6px;margin-top:2px;}
+  .mock-cta span{height:14px;border-radius:4px;background:var(--accent);width:44px;}
+  .mock-cta span.ghost{background:transparent;border:1px solid #c9c4b9;width:38px;}
+  .mock-img{height:52px;border-radius:6px;background:linear-gradient(120deg,#f0ece4,#e2ddd2);}
+  .mock-dark .mock-img{background:linear-gradient(120deg,#2a2f38,#3b424d);}
+  .mock-row{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;}
+  .mock-row div{height:30px;border-radius:5px;background:#f1eee7;border:1px solid #e6e2d8;}
+  .mock-dark .mock-row div{background:#22262d;border-color:#2f353d;}
+  .case-badge{
+    position:absolute;top:12px;left:clamp(16px,3vw,26px);z-index:2;
+    font-size:11px;font-weight:800;letter-spacing:.02em;
+    padding:5px 9px;border-radius:7px;
+    background:rgba(255,255,255,.94);color:var(--ink);
+  }
+  .case-badge--sample{background:rgba(20,22,26,.86);color:#e8e5df;border:1px solid rgba(255,255,255,.24);}
+  .case-body{padding:20px 22px 22px;display:grid;gap:10px;}
+  .case-body h3{font-size:18px;font-weight:800;letter-spacing:-.025em;word-break:keep-all;}
+  .case-body p{font-size:14px;color:var(--muted);word-break:keep-all;}
+  .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:2px;}
+  .tag{font-size:11.5px;font-family:var(--mono);color:var(--ink-2);background:var(--paper-2);border:1px solid var(--line);padding:4px 8px;border-radius:6px;}
+  .case-note{
+    margin-top:18px;font-size:13px;color:var(--muted);
+    background:var(--white);border:1px dashed var(--line);border-radius:12px;padding:14px 16px;
+    word-break:keep-all;
+  }
+
+  /* ---------- process ---------- */
+  .process{background:var(--ink);color:#f3f1ec;}
+  .process .sec-head p{color:#a9a5a0;}
+  .steps{display:grid;gap:1px;background:rgba(255,255,255,.1);border-radius:18px;overflow:hidden;}
+  .step{background:var(--ink);padding:22px;display:grid;gap:7px;grid-template-columns:auto 1fr;column-gap:16px;align-items:start;min-width:0;}
+  .step-n{
+    font-family:var(--mono);font-size:12px;font-weight:700;color:#ffb69c;
+    border:1px solid rgba(255,90,31,.4);background:rgba(255,90,31,.12);
+    width:30px;height:30px;border-radius:9px;display:grid;place-items:center;flex:0 0 auto;
+  }
+  .step h3{font-size:16.5px;font-weight:800;letter-spacing:-.02em;word-break:keep-all;}
+  .step p{font-size:13.5px;color:#a9a5a0;grid-column:2;word-break:keep-all;}
+  .process-foot{margin-top:22px;font-size:13px;color:#9d9993;word-break:keep-all;}
+  .process-foot b{color:#ffb69c;}
+
+  /* ---------- faq ---------- */
+  .faq-list{display:grid;gap:10px;max-width:820px;}
+  details{
+    background:var(--white);border:1px solid var(--line);border-radius:14px;overflow:hidden;
+  }
+  details[open]{border-color:#c6c1b5;}
+  summary{
+    list-style:none;cursor:pointer;padding:17px 50px 17px 20px;position:relative;
+    font-weight:750;font-size:15px;letter-spacing:-.015em;word-break:keep-all;
+  }
+  summary::-webkit-details-marker{display:none;}
+  summary::after{
+    content:"+";position:absolute;right:18px;top:50%;transform:translateY(-50%);
+    font-family:var(--mono);font-size:20px;color:var(--accent);line-height:1;transition:transform .18s ease;
+  }
+  details[open] summary::after{content:"–";}
+  .faq-a{padding:0 20px 18px;font-size:14px;color:var(--muted);word-break:keep-all;}
+  .faq-a b{color:var(--ink);}
+
+  /* ---------- cta ---------- */
+  .cta-sec{padding:clamp(56px,8vw,96px) 0;background:var(--paper-2);border-top:1px solid var(--line);}
+  .cta-card{
+    background:var(--ink);color:#fff;border-radius:26px;
+    padding:clamp(28px,5vw,52px);
+    display:grid;gap:26px;position:relative;overflow:hidden;
+  }
+  .cta-card::before{
+    content:"";position:absolute;inset:0;pointer-events:none;
+    background:radial-gradient(560px 300px at 92% 8%,rgba(255,90,31,.34),transparent 68%);
+  }
+  .cta-card > *{position:relative;z-index:1;}
+  .cta-card h2{font-size:clamp(26px,4.4vw,40px);line-height:1.2;letter-spacing:-.03em;font-weight:850;word-break:keep-all;}
+  .cta-card p{color:#bdb9b3;font-size:15px;max-width:38em;word-break:keep-all;margin-top:12px;}
+  .cta-actions{display:grid;gap:10px;}
+  .cta-actions .btn{width:100%;}
+  .contact-lines{display:grid;gap:8px;font-size:13.5px;color:#bdb9b3;font-family:var(--mono);grid-column:1 / -1;margin-top:6px;}
+  .contact-lines div{display:flex;gap:10px;justify-content:space-between;border-bottom:1px dashed rgba(255,255,255,.16);padding-bottom:8px;}
+  .contact-lines b{color:#fff;font-weight:700;}
+  .contact-ph{
+    border:1px dashed rgba(255,255,255,.3);border-radius:10px;
+    padding:10px 12px;color:#ffb69c;font-size:12.5px;line-height:1.5;
+    background:rgba(255,90,31,.08);
+    grid-column:1 / -1;
+  }
+
+  /* ---------- footer ---------- */
+  .site-foot{background:var(--paper);padding:32px 0 calc(32px + env(safe-area-inset-bottom));border-top:1px solid var(--line);}
+  .foot-inner{display:grid;gap:14px;font-size:12.5px;color:var(--muted);}
+  .foot-inner strong{color:var(--ink);font-size:13.5px;}
+  .foot-links{display:flex;gap:16px;flex-wrap:wrap;}
+
+  /* ---------- mobile sticky bar ---------- */
+  .mobile-bar{
+    position:fixed;left:0;right:0;bottom:0;z-index:70;
+    display:flex;gap:8px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));
+    background:rgba(246,244,239,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+    border-top:1px solid var(--line);
+    transform:translateY(120%);transition:transform .28s ease;
+  }
+  .mobile-bar.is-shown{transform:translateY(0);}
+  .mobile-bar .btn{flex:1;min-height:48px;padding:12px 14px;font-size:14px;border-radius:12px;}
+
+  /* ---------- responsive ---------- */
+  @media (min-width:640px){
+    .cards-3{grid-template-columns:repeat(3,minmax(0,1fr));}
+    .scope{grid-template-columns:1fr 1fr;}
+    .cta-actions{grid-template-columns:auto auto;justify-content:start;}
+    .cta-actions .btn{width:auto;}
+    .strip-inner{grid-template-columns:repeat(4,minmax(0,1fr));}
+    .foot-inner{grid-template-columns:1fr auto;align-items:end;}
+  }
+  @media (min-width:900px){
+    .nav{display:flex;}
+    .hero-grid{grid-template-columns:minmax(0,1.5fr) minmax(0,.85fr);gap:56px;}
+    .price-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+    .case-grid{grid-template-columns:repeat(3,minmax(0,1fr));}
+    .steps{grid-template-columns:repeat(2,minmax(0,1fr));}
+    .cta-card{grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);align-items:center;gap:44px;}
+    .cta-actions{grid-template-columns:1fr;gap:9px;}
+    .cta-actions .btn{width:100%;}
+    .mobile-bar{display:none;}
+  }
+  @media (min-width:1100px){
+    .hero{padding-top:96px;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto;}
+    *{transition:none !important;animation:none !important;}
+    .btn:hover{transform:none;}
+  }
+</style>
+</head>
+<body>
+
+<header class="site-head" id="siteHead">
+  <div class="wrap head-inner">
+    <a class="brand" href="#top" aria-label="원페이지 스튜디오 홈">
+      <span class="brand-mark" aria-hidden="true">P</span>
+      <span>
+        원페이지 스튜디오
+        <small>One Page Studio</small>
+      </span>
+    </a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="#pricing">가격</a>
+      <a href="#cases">작업 사례</a>
+      <a href="#process">진행 절차</a>
+      <a href="#faq">자주 묻는 질문</a>
+    </nav>
+    <a class="head-cta" href="#contact" data-contact-href="kakao">문의하기</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow eyebrow--dark">소상공인 홈페이지 수리 · 제작</span>
+        <h1>홈페이지, <span class="hl">고칠 곳만</span><br />빠르게 고쳐 드립니다.</h1>
+        <p class="hero-lead">
+          모바일에서 글자가 겹치고, 전화 버튼이 눌리지 않고, 가격이 작년 그대로인 홈페이지.
+          <strong>수정 3곳까지 당일 2시간 안에</strong> 정리해 드립니다. 49,000원.
+          새로 만드는 편이 나으면 <strong>5섹션 원페이지 랜딩</strong>을 48~72시간에 납품합니다.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn--primary" href="#contact" data-contact-href="kakao">카카오톡으로 문의</a>
+          <a class="btn btn--ghost" href="#pricing">가격 · 작업 범위 보기</a>
+        </div>
+        <div class="hero-note">
+          <span>당일 처리 가능</span>
+          <span>착수금 50% (수정은 전액)</span>
+          <span>PC · 모바일 대응</span>
+        </div>
+      </div>
+
+      <div class="hero-cards" aria-label="상품 요약">
+        <div class="mini">
+          <div class="mini-top">
+            <span class="mini-name">A. 홈페이지 긴급 수정</span>
+            <span class="mini-price">49,000<small>원</small></span>
+          </div>
+          <div class="mini-meta">수정 3곳 이내 · 당일 · 최대 2시간</div>
+        </div>
+        <div class="mini mini--hot">
+          <span class="mini-flag">첫 2명 특별가</span>
+          <div class="mini-top">
+            <span class="mini-name">B. 원페이지 랜딩 제작</span>
+            <span class="mini-price">199,000<small>원</small></span>
+          </div>
+          <div class="mini-meta">정상가 290,000원 · 5섹션 · 48~72시간</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="strip">
+    <div class="wrap strip-inner">
+      <div class="strip-item"><b>3곳 이내</b><span>수정 항목</span></div>
+      <div class="strip-item"><b>당일 2시간</b><span>긴급 수정 납기</span></div>
+      <div class="strip-item"><b>5섹션</b><span>랜딩 기본 구성</span></div>
+      <div class="strip-item"><b>48~72시간</b><span>랜딩 납기</span></div>
+    </div>
+  </div>
+
+  <!-- PAIN -->
+  <section class="sec" id="why">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">이런 곳, 많습니다</span>
+        <h2>새로 만들 필요 없이<br />세 곳만 고쳐도 달라집니다</h2>
+        <p>전체를 다시 만들면 비싸고 오래 걸립니다. 실제로 손님이 그냥 나가는 지점은 대개 한두 곳입니다.</p>
+      </div>
+      <div class="cards-3">
+        <article class="pain">
+          <span class="pain-num">01 / MOBILE</span>
+          <h3>휴대폰에서 화면이 깨짐</h3>
+          <p>글자가 겹치고, 사진이 화면을 넘치고, 메뉴 버튼이 사라집니다. 손님의 80%는 휴대폰으로 봅니다.</p>
+        </article>
+        <article class="pain">
+          <span class="pain-num">02 / CONTACT</span>
+          <h3>전화·예약 버튼이 안 눌림</h3>
+          <p>번호만 적혀 있어 손님이 직접 눌러 복사해야 합니다. 버튼 하나로 연결되면 문의가 바로 늘어납니다.</p>
+        </article>
+        <article class="pain">
+          <span class="pain-num">03 / CONTENT</span>
+          <h3>가격·영업시간이 예전 것</h3>
+          <p>가격 인상, 휴무 변경, 새 메뉴가 반영되지 않은 채 방치되면 신뢰부터 잃습니다. 문구 교체로 해결됩니다.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="sec pricing" id="pricing">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">가격과 작업 범위</span>
+        <h2>딱 두 가지입니다</h2>
+        <p>고칠 곳이 조금이면 A, 새로 만드는 게 나으면 B. 상담에서 어느 쪽이 맞는지 먼저 정리해 드립니다.</p>
+      </div>
+
+      <div class="price-grid">
+        <article class="plan">
+          <div>
+            <span class="plan-kicker">Product A</span>
+            <h3>홈페이지 긴급 수정</h3>
+          </div>
+          <div class="plan-price">
+            <b>49,000원</b>
+            <em>당일 처리</em>
+          </div>
+          <p class="plan-desc">지금 쓰는 홈페이지를 그대로 두고, 손님에게 보이는 문제만 빠르게 정리합니다.</p>
+          <ul>
+            <li>수정 3곳 이내 · 최대 2시간 작업</li>
+            <li>문구 · 가격 · 영업시간 · 사진 교체</li>
+            <li>전화 · 카카오톡 · 예약 버튼 연결</li>
+            <li>모바일 화면 깨짐 수정</li>
+            <li>작업 후 수정 1회 무료</li>
+          </ul>
+          <div class="plan-foot">착수금 없이 전액 결제 · 접수 후 당일 처리</div>
+          <a class="btn btn--line" href="#contact" data-contact-href="kakao">수정 문의하기</a>
+        </article>
+
+        <article class="plan plan--feature">
+          <span class="plan-badge">첫 2명 특별가</span>
+          <div>
+            <span class="plan-kicker">Product B</span>
+            <h3>반응형 원페이지 랜딩 제작</h3>
+          </div>
+          <div class="plan-price">
+            <b>199,000원</b>
+            <del>290,000원</del>
+          </div>
+          <p class="plan-desc">한 장으로 끝내는 소개 페이지. 소개 · 메뉴 · 위치 · 문의까지 손님이 필요한 순서로 담습니다.</p>
+          <ul>
+            <li>5개 섹션 기획 · 디자인 · 퍼블리싱</li>
+            <li>PC · 모바일 반응형 (휴대폰 우선)</li>
+            <li>전화 · 카카오톡 · 오시는 길 연결</li>
+            <li>기본 검색 노출 설정 (제목 · 설명)</li>
+            <li>납품 후 수정 2회 · 착수금 50%</li>
+          </ul>
+          <div class="plan-foot">48~72시간 납품 · 특별가는 선착순 2명 한정</div>
+          <a class="btn btn--primary" href="#contact" data-contact-href="kakao">제작 문의하기</a>
+        </article>
+      </div>
+
+      <div class="scope">
+        <div class="scope-box">
+          <h4>포함되는 작업</h4>
+          <div class="chips">
+            <span class="chip chip--yes">문구 · 가격 변경</span>
+            <span class="chip chip--yes">사진 교체</span>
+            <span class="chip chip--yes">버튼 · 링크 연결</span>
+            <span class="chip chip--yes">모바일 레이아웃 수정</span>
+            <span class="chip chip--yes">전화 · 카톡 연결</span>
+            <span class="chip chip--yes">원페이지 신규 제작</span>
+          </div>
+        </div>
+        <div class="scope-box">
+          <h4>별도 견적 (범위 확인 후 안내)</h4>
+          <div class="chips">
+            <span class="chip chip--no">페이지 · 섹션 추가</span>
+            <span class="chip chip--no">결제 · 예약 시스템</span>
+            <span class="chip chip--no">쇼핑몰 기능</span>
+            <span class="chip chip--no">디자인 전체 리뉴얼</span>
+            <span class="chip chip--no">도메인 · 호스팅 비용</span>
+            <span class="chip chip--no">로고 · 사진 촬영</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CASES -->
+  <section class="sec" id="cases">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">작업 사례</span>
+        <h2>실제로 만든 페이지</h2>
+        <p>납품한 페이지는 상호·연락처를 가리고 구조만 보여 드립니다. 아래 두 장은 디자인 예시입니다.</p>
+      </div>
+
+      <div class="case-grid">
+        <article class="case">
+          <div class="case-shot">
+            <span class="case-badge">실제 제작</span>
+            <div class="browser" aria-hidden="true">
+              <div class="browser-bar"><i></i><i></i><i></i><span class="browser-url">example-brand.co.kr (상호 비공개)</span></div>
+              <div class="mock mock-dark">
+                <div class="m-eyebrow"></div>
+                <div class="m-h"></div>
+                <div class="m-h two"></div>
+                <div class="m-p"></div>
+                <div class="mock-cta"><span></span><span class="ghost"></span></div>
+                <div class="mock-row"><div></div><div></div><div></div></div>
+                <div class="mock-img"></div>
+              </div>
+            </div>
+          </div>
+          <div class="case-body">
+            <h3>F&amp;B 프랜차이즈 창업 상담 랜딩</h3>
+            <p>가맹 문의를 받는 원페이지. 비용 비교표·계산기·상담 폼·모바일 하단 고정 버튼까지 한 장에 담았습니다.</p>
+            <div class="tags">
+              <span class="tag">원페이지 랜딩</span>
+              <span class="tag">상담 폼</span>
+              <span class="tag">모바일 390px</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="case">
+          <div class="case-shot">
+            <span class="case-badge case-badge--sample">디자인 예시</span>
+            <div class="browser" aria-hidden="true">
+              <div class="browser-bar"><i></i><i></i><i></i><span class="browser-url">cafe-example.kr (예시)</span></div>
+              <div class="mock">
+                <div class="m-eyebrow"></div>
+                <div class="m-h"></div>
+                <div class="mock-img"></div>
+                <div class="m-p"></div>
+                <div class="mock-cta"><span></span></div>
+                <div class="mock-row"><div></div><div></div><div></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="case-body">
+            <h3>동네 카페 원페이지</h3>
+            <p>메뉴·영업시간·오시는 길 중심. 손님이 카카오톡 채널로 바로 문의할 수 있게 구성한 예시입니다.</p>
+            <div class="tags">
+              <span class="tag">매장 소개</span>
+              <span class="tag">메뉴 섹션</span>
+              <span class="tag">카톡 연결</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="case">
+          <div class="case-shot">
+            <span class="case-badge case-badge--sample">디자인 예시</span>
+            <div class="browser" aria-hidden="true">
+              <div class="browser-bar"><i></i><i></i><i></i><span class="browser-url">academy-example.kr (예시)</span></div>
+              <div class="mock">
+                <div class="m-eyebrow"></div>
+                <div class="m-h two"></div>
+                <div class="m-p"></div>
+                <div class="mock-cta"><span></span><span class="ghost"></span></div>
+                <div class="mock-row"><div></div><div></div><div></div></div>
+                <div class="mock-img"></div>
+              </div>
+            </div>
+          </div>
+          <div class="case-body">
+            <h3>학원 상담 신청 랜딩</h3>
+            <p>수업 소개·시간표·상담 신청을 한 화면 흐름으로 정리한 예시. 모바일에서 신청까지 2번의 탭으로 끝냅니다.</p>
+            <div class="tags">
+              <span class="tag">상담 신청</span>
+              <span class="tag">시간표</span>
+              <span class="tag">모바일 우선</span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="case-note">
+        사례 이미지는 페이지 구조를 보여 주기 위한 도식이며, 실제 납품 화면의 상호·연락처·사진은 모두 가렸습니다.
+        “디자인 예시”로 표시된 두 장은 실제 거래 사례가 아닙니다.
+      </p>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="sec process" id="process">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow eyebrow--dark">진행 절차</span>
+        <h2>문의부터 납품까지<br />네 단계</h2>
+        <p>상담은 카카오톡이나 전화로 짧게 합니다. 홈페이지 주소와 “이 부분이 불편하다” 세 줄이면 충분합니다.</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <span class="step-n">01</span>
+          <h3>상황 접수</h3>
+          <p>홈페이지 주소와 고치고 싶은 곳을 알려 주세요. 사진이나 화면 캡처를 보내 주시면 더 정확합니다.</p>
+        </div>
+        <div class="step">
+          <span class="step-n">02</span>
+          <h3>가능 여부 · 금액 확정</h3>
+          <p>30분 안에 가능한지, A와 B 중 어느 쪽인지, 최종 금액을 회신합니다. 수정 항목 3곳을 함께 정합니다.</p>
+        </div>
+        <div class="step">
+          <span class="step-n">03</span>
+          <h3>착수금 후 작업 시작</h3>
+          <p>랜딩은 착수금 50%, 수정은 전액 결제 후 시작합니다. 작업 중 사정이 생기면 바로 알려 드립니다.</p>
+        </div>
+        <div class="step">
+          <span class="step-n">04</span>
+          <h3>납품 · 수정 · 잔금</h3>
+          <p>수정은 당일 2시간, 랜딩은 48~72시간. 확인 후 잔금을 주시면 원본 파일과 수정 1~2회를 드립니다.</p>
+        </div>
+      </div>
+      <p class="process-foot">
+        <b>당일 처리는 오후 6시 이전 접수분 기준</b>입니다. 그 이후 접수는 다음 날 오전에 처리합니다.
+      </p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="sec" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">자주 묻는 질문</span>
+        <h2>계약 전에 확인하세요</h2>
+      </div>
+      <div class="faq-list">
+        <details open>
+          <summary>수정 “3곳”은 어떤 기준인가요?</summary>
+          <div class="faq-a">화면 한 곳에서 문구·가격을 바꾸는 것을 1곳으로 봅니다. 사진 1장 교체도 1곳입니다. <b>새 페이지 추가, 예약·결제 기능, 디자인 전체 교체</b>는 3곳에 포함되지 않으며 별도 견적으로 안내합니다.</div>
+        </details>
+        <details>
+          <summary>아임웹·카페24·워드프레스도 고칠 수 있나요?</summary>
+          <div class="faq-a">관리자 계정과 수정 권한을 주시면 대부분 가능합니다. 먼저 페이지를 확인해 <b>손댈 수 있는 범위인지 회신</b>드리고, 구조상 수정이 어려우면 다른 방법을 안내합니다.</div>
+        </details>
+        <details>
+          <summary>도메인이나 호스팅이 없어도 되나요?</summary>
+          <div class="faq-a">원페이지 랜딩은 <b>호스팅 세팅까지 도와 드리며</b>, 도메인·호스팅 이용료는 실제 비용 그대로 별도입니다. 이미 쓰는 주소가 있으면 그대로 연결합니다.</div>
+        </details>
+        <details>
+          <summary>세금계산서 발행이 되나요?</summary>
+          <div class="faq-a">현재 <b>개인 프리랜서</b>로 진행하고 있어 세금계산서는 발행되지 않습니다. 사업자 고객이 원하시면 <b>3.3% 원천징수</b> 또는 계좌이체 기준으로 계약 전에 미리 안내드립니다.</div>
+        </details>
+        <details>
+          <summary>작업물은 어디까지 쓸 수 있나요?</summary>
+          <div class="faq-a">납품한 페이지의 소유와 사용은 <b>고객님께 있습니다.</b> 포트폴리오에 소개하는 것은 상호·연락처를 가린 상태로, <b>허락해 주실 때만</b> 합니다. 후기 작성을 조건으로 가격을 올리거나 내리지 않습니다.</div>
+        </details>
+        <details>
+          <summary>작업이 마음에 안 들면 어떻게 하나요?</summary>
+          <div class="faq-a"><b>작업 착수 전에는 전액 환불</b>해 드립니다. 착수 후에는 진행된 부분을 확인한 뒤 남은 금액으로 정리합니다. 범위가 애매하면 시작 전에 글로 확정합니다.</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="cta-sec" id="contact">
+    <div class="wrap">
+      <div class="cta-card">
+        <div>
+          <span class="eyebrow eyebrow--dark">문의</span>
+          <h2>지금 홈페이지,<br />사진 한 장만 보내 주세요</h2>
+          <p>
+            “여기가 이상해요” 정도면 충분합니다. 가능한지, 얼마인지, 언제 되는지를 먼저 알려 드리고
+            그다음에 진행합니다. 상담은 무료입니다.
+          </p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn--primary" href="#" data-contact-href="kakao" id="ctaKakao">카카오톡 문의</a>
+          <a class="btn btn--ghost" href="#" data-contact-href="phone" id="ctaPhone">전화 문의</a>
+          <div class="contact-lines" id="contactLines">
+            <div><span>전화</span><b data-contact="phone">—</b></div>
+            <div><span>카카오톡</span><b data-contact="kakao">—</b></div>
+            <div><span>이메일</span><b data-contact="email">—</b></div>
+          </div>
+          <p class="contact-ph" id="contactPlaceholder">
+            연락처 미설정 — <span style="font-family:var(--mono)">index.html</span> 맨 아래 CONFIG에 전화번호와 카카오톡 채널 주소를 넣으면 이 안내가 사라지고 버튼이 실제로 연결됩니다.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-inner">
+    <div>
+      <strong>원페이지 스튜디오</strong><br />
+      소상공인 홈페이지 수리 · 원페이지 제작<br />
+      <span style="font-family:var(--mono);font-size:11.5px;color:var(--muted-2)">© 2026 One Page Studio</span>
+    </div>
+    <div class="foot-links">
+      <a href="#pricing">가격</a>
+      <a href="#cases">사례</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">문의</a>
+    </div>
+  </div>
+</footer>
+
+<div class="mobile-bar" id="mobileBar">
+  <a class="btn btn--line" href="#pricing">가격 보기</a>
+  <a class="btn btn--primary" href="#contact" data-contact-href="kakao">문의하기</a>
+</div>
+
+<script>
+/* ============================================================
+   CONFIG — 여기만 채우면 페이지 전체 문의 버튼이 연결됩니다.
+   phone : 숫자만 또는 하이픈 포함 (예: "010-1234-5678")
+   kakao : 카카오톡 채널 URL (예: "https://pf.kakao.com/_xxxxx")
+   email : (예: "hello@example.com")
+   비워 두면 자리표시 상태로 남습니다.
+   ============================================================ */
+const CONFIG = {
+  phone: "010-7634-5872",
+  kakao: "https://open.kakao.com/o/sYRpcV1i",
+  email: ""
+};
+(function () {
+  const digits = (CONFIG.phone || "").replace(/[^0-9]/g, "");
+  const hasAny = !!(CONFIG.phone || CONFIG.kakao || CONFIG.email);
+
+  document.querySelectorAll('[data-contact-href]').forEach(function (el) {
+    const kind = el.getAttribute('data-contact-href');
+    if (kind === 'phone' && digits) {
+      el.setAttribute('href', 'tel:' + digits);
+    } else if (kind === 'kakao' && CONFIG.kakao) {
+      el.setAttribute('href', CONFIG.kakao);
+      el.setAttribute('target', '_blank');
+      el.setAttribute('rel', 'noopener');
+    } else if (kind === 'kakao' && !CONFIG.kakao && digits) {
+      el.setAttribute('href', 'tel:' + digits);   // 카카오 미설정 시 전화로 대체
+    } else {
+      el.setAttribute('href', '#contact');
+      el.setAttribute('aria-disabled', 'true');
+      el.setAttribute('title', '연락처가 아직 설정되지 않았습니다');
+    }
+  });
+
+  const set = function (key, value, label) {
+    document.querySelectorAll('[data-contact="' + key + '"]').forEach(function (node) {
+      node.textContent = value || '미설정';
+    });
+  };
+  set('phone', CONFIG.phone);
+  set('kakao', CONFIG.kakao ? '카카오톡 채널' : '');
+  set('email', CONFIG.email);
+
+  const ph = document.getElementById('contactPlaceholder');
+  const lines = document.getElementById('contactLines');
+  if (hasAny) {
+    if (ph) ph.style.display = 'none';
+    if (lines) lines.style.display = '';
+  } else {
+    if (lines) lines.style.display = 'none';
+  }
+
+  /* 스크롤 시 헤더 / 모바일 하단 바 */
+  const head = document.getElementById('siteHead');
+  const bar = document.getElementById('mobileBar');
+  const cta = document.getElementById('contact');
+  const onScroll = function () {
+    const y = window.scrollY || window.pageYOffset;
+    head.classList.toggle('is-scrolled', y > 8);
+    if (bar) {
+      const rect = cta.getBoundingClientRect();
+      const nearCta = rect.top < window.innerHeight * 0.85;
+      bar.classList.toggle('is-shown', y > 620 && !nearCta);
+    }
+  };
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+})();
+</script>
+</body>
+</html>
